@@ -1,0 +1,243 @@
+<html>
+<head>
+<title>Sports World</title>
+<style>
+body {
+  background-color: lightyellow;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: red;
+  text-align: center;
+  text-shadow: 2px 2px 5px gray;
+}
+
+p {
+  text-align: center;
+  color: blue;
+  font-size: 18px;
+}
+
+a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px;
+  color: purple;
+}
+
+a:hover {
+  color: orange;
+}
+
+h2 {
+  color: darkblue;
+  border-bottom: 2px solid orange;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+table {
+  border-collapse: collapse;
+  background-color: lightyellow;
+  margin-top: 15px;
+}
+
+th {
+  background-color: hotpink;
+  color: white;
+}
+
+td, th {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid black;
+}
+
+tr:hover {
+  background-color: lightblue;
+}
+
+
+form {
+  background-color: white;
+  padding: 20px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px gray;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 90%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+input[type="submit"] {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="reset"] {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: darkgreen;
+}
+
+input[type="reset"]:hover {
+  background-color: darkred;
+}
+
+center {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+</style>
+
+</head>
+
+<body bgcolor="lightyellow">
+<script>
+function checkForm(form){
+
+  if(form.name.value == "")
+  {
+    alert("Error: Name cannot be blank!");
+    form.name.focus();
+    return false;
+  }
+
+   var re = /^[A-Za-z ]+$/;
+  if(!re.test(form.name.value))
+  {
+    alert("Error: Name must contain only letters!");
+    form.name.focus();
+    return false;
+  }
+
+ 
+  if(form.product.value == "")
+  {
+    alert("Error: Please select a product!");
+    form.product.focus();
+    return false;
+  }
+
+   if(form.quantity.value == "" || form.quantity.value <= 0)
+  {
+    alert("Error: Enter valid quantity!");
+    form.quantity.focus();
+    return false;
+  }
+
+  alert("Order placed successfully!");
+  return true;
+}
+</script>
+<center>
+<h1><font color="black">🏆 SPORTS WORLD STORE 🏆</font></h1>
+<p><font color="grey" size="4">All Sports Equipment Available Here</font></p>
+</center>
+
+<hr color="orange" size="3">
+
+<center>
+<a href="#"><font color="purple" size="4">Home</font></a> |
+<a href="#"><font color="brown" size="4">Products</font></a> |
+<a href="#"><font color="darkgreen" size="4">Gallery</font></a> |
+<a href="#"><font color="blue" size="4">Contact</font></a>
+</center>
+
+<hr color="orange" size="3">
+
+<center>
+<h2><font color="darkred">Available Sports Items</font></h2>
+
+<table border="3" bgcolor="lightyellow" cellpadding="12">
+
+<tr bgcolor="pink">
+<th>Item Name</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>Cricket Bat</td>
+<td>₹1500</td>
+</tr>
+
+<tr>
+<td>Football</td>
+<td>₹700</td>
+</tr>
+
+<tr>
+<td>Badminton Racket</td>
+<td>₹900</td>
+</tr>
+
+<tr>
+<td>Basketball</td>
+<td>₹850</td>
+</tr>
+
+<tr>
+<td>Skipping Rope</td>
+<td>₹200</td>
+</tr>
+
+</table>
+
+</center>
+
+<hr color="orange" size="3">
+
+<center>
+<h2><font color="darkred">Order Form</font></h2>
+
+<form onsubmit="return checkForm(this);">
+Name: <input  name="name" type="text"><br><br>
+
+Select Product:
+<select name="product">
+<option>Cricket Bat</option>
+<option>Football</option>
+<option>Badminton Racket</option>
+<option>Basketball</option>
+</select>
+
+<br><br>
+
+Quantity: <input name="quantity" type="number"><br><br>
+
+<input type="submit" value="Place Order">
+<input type="reset" value="Clear">
+</form>
+
+</center>
+
+<hr color="orange" size="3">
+
+<center>
+<font color="darkblue">© 2026 Sports World Store</font>
+</center>
+
+</body>
+</html>
